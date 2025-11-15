@@ -42,3 +42,15 @@ Thumbs.db
 .nx/workspace-data
 .cursor/rules/nx-rules.mdc
 .github/instructions/nx.instructions.md
+
+.angular
+
+test-output
+
+# Environment files
+*.env
+*.local.ts
+*.local.js
+environment.ts
+environment.prod.ts
+

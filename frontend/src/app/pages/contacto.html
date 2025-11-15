@@ -1,0 +1,46 @@
+<div class="form-card" style="max-width: 600px; margin: auto;">
+
+  <mat-card>
+    <mat-card-title>Contacto</mat-card-title>
+    <mat-card-subtitle>Envíanos tu mensaje</mat-card-subtitle>
+
+    <mat-card-content>
+
+      <form (ngSubmit)="onSubmit(contactoForm)" #contactoForm="ngForm">
+
+        <mat-form-field appearance="outline" class="input-full">
+          <mat-label>Nombre</mat-label>
+          <input matInput name="nombre" [(ngModel)]="modelo.nombre" required>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="input-full">
+          <mat-label>Correo</mat-label>
+          <input matInput type="email" name="correo" [(ngModel)]="modelo.correo" required>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="input-full">
+          <mat-label>Teléfono</mat-label>
+          <input matInput name="telefono" [(ngModel)]="modelo.telefono">
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="input-full">
+          <mat-label>Asunto</mat-label>
+          <input matInput name="asunto" [(ngModel)]="modelo.asunto" required>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="input-full">
+          <mat-label>Mensaje</mat-label>
+          <textarea matInput name="mensaje" rows="5" [(ngModel)]="modelo.mensaje" required></textarea>
+        </mat-form-field>
+
+        <button mat-raised-button color="primary" type="submit" [disabled]="cargando">
+          {{ cargando ? "Enviando..." : "Enviar" }}
+        </button>
+
+      </form>
+
+    </mat-card-content>
+
+  </mat-card>
+
+</div>

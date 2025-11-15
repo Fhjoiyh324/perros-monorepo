@@ -1,0 +1,73 @@
+<!-- frontend/src/app/pages/formulario.html -->
+
+<main class="main">
+  <div class="container">
+    <header class="page-header">
+      <h1>Encuesta: Encuentra tu Raza Ideal</h1>
+    </header>
+
+    <form action="#" method="post">
+      <div class="form-group">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+      </div>
+
+      <div class="form-group">
+        <label for="tamano">¿Qué tamaño de perro prefieres?</label>
+        <select id="tamano" name="tamano" required>
+          <option value="">Selecciona una opción…</option>
+          <option>Pequeño</option>
+          <option>Mediano</option>
+          <option>Grande</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>¿Qué características buscas? (elige una o varias)</label>
+        <div>
+          <input type="checkbox" id="car_jugueton" name="caracteristicas" value="Juguetón">
+          <label for="car_jugueton">Juguetón</label>
+        </div>
+        <div>
+          <input type="checkbox" id="car_tranquilo" name="caracteristicas" value="Tranquilo">
+          <label for="car_tranquilo">Tranquilo</label>
+        </div>
+        <div>
+          <input type="checkbox" id="car_ninos" name="caracteristicas" value="Bueno con niños">
+          <label for="car_ninos">Bueno con niños</label>
+        </div>
+        <div>
+          <input type="checkbox" id="car_guardian" name="caracteristicas" value="Guardián">
+          <label for="car_guardian">Guardián</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>¿Cuál es tu nivel de actividad?</label>
+        <div>
+          <input type="radio" id="act_bajo" name="actividad" value="Bajo" required>
+          <label for="act_bajo">Bajo</label>
+        </div>
+        <div>
+          <input type="radio" id="act_medio" name="actividad" value="Medio">
+          <label for="act_medio">Medio</label>
+        </div>
+        <div>
+          <input type="radio" id="act_alto" name="actividad" value="Alto">
+          <label for="act_alto">Alto</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="comentarios">Comentarios adicionales o razas que te interesen</label>
+        <textarea id="comentarios" name="comentarios" placeholder="Cuéntanos más…"></textarea>
+      </div>
+
+      <input type="submit" value="Enviar" class="btn">
+    </form>
+  </div>
+
+  <footer class="site-footer">
+    © 2025 DOGS — Todos los derechos reservados — Creado por Brian Sias García
+  </footer>
+</main>

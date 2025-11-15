@@ -1,0 +1,67 @@
+<!-- frontend/src/app/app.html -->
+<header class="topbar">
+  <button class="hamburger-btn" (click)="sidenav.toggle()">
+    ☰
+  </button>
+
+  <span class="topbar-title">DOGS</span>
+</header>
+
+
+<mat-sidenav-container class="layout-container">
+  <!-- SIDENAV -->
+  <mat-sidenav
+    #sidenav
+    class="layout-sidenav"
+    [mode]="isDesktop ? 'side' : 'over'"
+    [opened]="isDesktop"
+  >
+    <div class="sidebar-header">
+      <img src="/Logo_DOGS.png" alt="Logo DOGS" class="sidebar-logo" />
+      <h1 class="sidebar-title">DOGS</h1>
+    </div>
+
+    <nav class="nav">
+      <a
+        mat-list-item
+        routerLink="/"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+      >
+        Inicio
+      </a>
+      <a mat-list-item routerLink="/historia" routerLinkActive="active">
+        Historia
+      </a>
+      <a mat-list-item routerLink="/razas-populares" routerLinkActive="active">
+        Razas populares
+      </a>
+      <a mat-list-item routerLink="/galeria" routerLinkActive="active">
+        Galería
+      </a>
+      <a mat-list-item routerLink="/multimedia" routerLinkActive="active">
+        Multimedia
+      </a>
+      <a mat-list-item routerLink="/tablas" routerLinkActive="active">
+        Tablas
+      </a>
+      <a mat-list-item routerLink="/formulario" routerLinkActive="active">
+        Formulario
+      </a>
+    </nav>
+  </mat-sidenav>
+
+  <!-- CONTENIDO -->
+  <mat-sidenav-content class="layout-content">
+    <!-- Toolbar solo en móvil (cuando isDesktop = false) -->
+    <mat-toolbar color="primary" class="top-toolbar" *ngIf="!isDesktop">
+      <button mat-icon-button (click)="sidenav.toggle()">
+        <mat-icon>menu</mat-icon>
+      </button>
+      <span>DOGS</span>
+    </mat-toolbar>
+
+    <!-- Aquí se dibujan tus páginas -->
+    <router-outlet></router-outlet>
+  </mat-sidenav-content>
+</mat-sidenav-container>
