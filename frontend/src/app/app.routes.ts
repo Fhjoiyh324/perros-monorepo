@@ -36,6 +36,11 @@ export const appRoutes: Route[] = [
     loadComponent: () =>
       import('./pages/formulario').then((m) => m.FormularioComponent),
   },
+  {
+    path: 'contacto',
+    loadComponent: () =>
+      import('./pages/contacto').then((m) => m.ContactoComponent),
+  },
 
   { path: '**', redirectTo: '' },
 ];

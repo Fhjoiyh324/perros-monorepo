@@ -54,7 +54,7 @@ export class ContactoComponent {
     this.cargando = true;
 
     this.http
-      .post('http://localhost:4000/api/contactos', this.modelo)
+      .post('http://localhost:4000/api', this.modelo)
       .subscribe({
         next: () => {
           alert('Mensaje enviado correctamente');
